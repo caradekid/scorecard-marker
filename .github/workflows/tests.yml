@@ -1,0 +1,26 @@
+name: tests
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - name: Kotlin core and HTTP service
+        run: ./gradlew :core:jvmTest
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Python harness
+        run: |
+          pip install pillow numpy
+          python3 -m unittest harness/test_eval.py harness/test_extract.py harness/test_decide.py harness/test_quality_report.py harness/synth/test_make_cards.py

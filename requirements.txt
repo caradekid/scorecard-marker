@@ -1,0 +1,3 @@
+anthropic  # only for the API reader; not needed with Claude Code
+pillow     # synthetic cards
+numpy      # synthetic cards

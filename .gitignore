@@ -1,0 +1,12 @@
+build/
+.gradle/
+.kotlin/
+*.class
+__pycache__/
+# Card photos are third-party material: never commit them. Put them in fixtures/ locally.
+fixtures/*
+!fixtures/README.md
+out/
+
+# synthetic cards are generated, not stored (python3 harness/synth/make_cards.py)
+truth/synth-*.json

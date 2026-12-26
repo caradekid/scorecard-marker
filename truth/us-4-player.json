@@ -1,0 +1,298 @@
+{
+ "id": "us-4-player-black-tees",
+ "course": {
+  "name": "US-style card, black tees (transcribed)",
+  "holes": [
+   {
+    "n": 1,
+    "par": 4,
+    "si": 9
+   },
+   {
+    "n": 2,
+    "par": 4,
+    "si": 3
+   },
+   {
+    "n": 3,
+    "par": 3,
+    "si": 15
+   },
+   {
+    "n": 4,
+    "par": 5,
+    "si": 1
+   },
+   {
+    "n": 5,
+    "par": 4,
+    "si": 7
+   },
+   {
+    "n": 6,
+    "par": 4,
+    "si": 13
+   },
+   {
+    "n": 7,
+    "par": 3,
+    "si": 17
+   },
+   {
+    "n": 8,
+    "par": 5,
+    "si": 5
+   },
+   {
+    "n": 9,
+    "par": 4,
+    "si": 11
+   },
+   {
+    "n": 10,
+    "par": 4,
+    "si": 10
+   },
+   {
+    "n": 11,
+    "par": 5,
+    "si": 4
+   },
+   {
+    "n": 12,
+    "par": 3,
+    "si": 16
+   },
+   {
+    "n": 13,
+    "par": 4,
+    "si": 2
+   },
+   {
+    "n": 14,
+    "par": 4,
+    "si": 8
+   },
+   {
+    "n": 15,
+    "par": 4,
+    "si": 14
+   },
+   {
+    "n": 16,
+    "par": 5,
+    "si": 6
+   },
+   {
+    "n": 17,
+    "par": 3,
+    "si": 18
+   },
+   {
+    "n": 18,
+    "par": 4,
+    "si": 12
+   }
+  ]
+ },
+ "markConvention": {
+  "CIRCLE": "UNDER_PAR"
+ },
+ "players": [
+  {
+   "name": "T",
+   "strokes": [
+    4,
+    5,
+    3,
+    6,
+    3,
+    4,
+    3,
+    6,
+    4,
+    5,
+    5,
+    2,
+    6,
+    4,
+    5,
+    4,
+    3,
+    6
+   ],
+   "marks": [
+    null,
+    null,
+    null,
+    null,
+    "CIRCLE",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    "CIRCLE",
+    null,
+    null,
+    null,
+    "CIRCLE",
+    null,
+    null
+   ],
+   "out": 38,
+   "in": 40,
+   "total": 78,
+   "handicap": 6,
+   "net": 72
+  },
+  {
+   "name": "H",
+   "strokes": [
+    3,
+    5,
+    4,
+    7,
+    5,
+    4,
+    5,
+    5,
+    3,
+    4,
+    7,
+    3,
+    5,
+    3,
+    4,
+    6,
+    4,
+    5
+   ],
+   "marks": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    "CIRCLE",
+    null,
+    null,
+    null,
+    null,
+    "CIRCLE",
+    null,
+    null,
+    null,
+    null
+   ],
+   "out": 41,
+   "in": 41,
+   "total": 82,
+   "handicap": 10,
+   "net": 72
+  },
+  {
+   "name": "M",
+   "strokes": [
+    4,
+    6,
+    3,
+    6,
+    5,
+    5,
+    3,
+    5,
+    4,
+    3,
+    6,
+    4,
+    4,
+    4,
+    3,
+    6,
+    4,
+    5
+   ],
+   "marks": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    "CIRCLE",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "out": 41,
+   "in": 39,
+   "total": 80,
+   "handicap": 13,
+   "net": 67
+  },
+  {
+   "name": "J",
+   "strokes": [
+    5,
+    7,
+    3,
+    5,
+    6,
+    4,
+    2,
+    7,
+    5,
+    4,
+    5,
+    4,
+    5,
+    4,
+    4,
+    4,
+    3,
+    4
+   ],
+   "marks": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    "CIRCLE",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    "CIRCLE",
+    null,
+    null
+   ],
+   "out": 44,
+   "in": 37,
+   "total": 81,
+   "handicap": 11,
+   "net": 70
+  }
+ ],
+ "notes": [
+  "Transcribed by hand from a photo; not committed as an image."
+ ]
+}

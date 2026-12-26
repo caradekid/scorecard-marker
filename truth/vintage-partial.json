@@ -1,0 +1,126 @@
+{
+ "id": "vintage-back-nine-partial",
+ "course": {
+  "name": "Vintage partial card, holes 10-18 (transcribed)",
+  "holes": [
+   {
+    "n": 10,
+    "par": 4,
+    "si": 8
+   },
+   {
+    "n": 11,
+    "par": 3,
+    "si": 14
+   },
+   {
+    "n": 12,
+    "par": 5,
+    "si": 2
+   },
+   {
+    "n": 13,
+    "par": 3,
+    "si": 16
+   },
+   {
+    "n": 14,
+    "par": 4,
+    "si": 18
+   },
+   {
+    "n": 15,
+    "par": 4,
+    "si": 6
+   },
+   {
+    "n": 16,
+    "par": 5,
+    "si": 4
+   },
+   {
+    "n": 17,
+    "par": 4,
+    "si": 12
+   },
+   {
+    "n": 18,
+    "par": 4,
+    "si": 10
+   }
+  ]
+ },
+ "markConvention": {},
+ "players": [
+  {
+   "name": "A",
+   "strokes": [
+    6,
+    6,
+    8,
+    6,
+    5,
+    7,
+    6,
+    5,
+    6
+   ],
+   "in": 51,
+   "total": 100
+  },
+  {
+   "name": "B",
+   "strokes": [
+    6,
+    7,
+    5,
+    3,
+    4,
+    5,
+    6,
+    6,
+    null
+   ],
+   "out": 46,
+   "in": 41,
+   "total": 87
+  },
+  {
+   "name": "D",
+   "strokes": [
+    6,
+    4,
+    7,
+    3,
+    4,
+    5,
+    6,
+    5,
+    6
+   ],
+   "out": 49,
+   "in": 46,
+   "total": 95
+  },
+  {
+   "name": "E",
+   "strokes": [
+    9,
+    5,
+    8,
+    5,
+    8,
+    7,
+    8,
+    9,
+    9
+   ],
+   "out": 69,
+   "in": 68,
+   "total": 137
+  }
+ ],
+ "notes": [
+  "Row to player mapping is not recoverable. Rows A and B are expected to fail arithmetic: A adds to 55 vs printed 51; B has a blank cell that cannot make 41."
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "id": "vintage-1960s-three-rows",
+ "course": {
+  "name": "1960s card, men's par (transcribed)",
+  "holes": [
+   {
+    "n": 1,
+    "par": 4,
+    "si": 11
+   },
+   {
+    "n": 2,
+    "par": 4,
+    "si": 13
+   },
+   {
+    "n": 3,
+    "par": 4,
+    "si": 1
+   },
+   {
+    "n": 4,
+    "par": 3,
+    "si": 17
+   },
+   {
+    "n": 5,
+    "par": 4,
+    "si": 9
+   },
+   {
+    "n": 6,
+    "par": 4,
+    "si": 7
+   },
+   {
+    "n": 7,
+    "par": 4,
+    "si": 5
+   },
+   {
+    "n": 8,
+    "par": 5,
+    "si": 3
+   },
+   {
+    "n": 9,
+    "par": 4,
+    "si": 15
+   },
+   {
+    "n": 10,
+    "par": 4,
+    "si": 10
+   },
+   {
+    "n": 11,
+    "par": 4,
+    "si": 4
+   },
+   {
+    "n": 12,
+    "par": 4,
+    "si": 12
+   },
+   {
+    "n": 13,
+    "par": 3,
+    "si": 16
+   },
+   {
+    "n": 14,
+    "par": 5,
+    "si": 2
+   },
+   {
+    "n": 15,
+    "par": 4,
+    "si": 8
+   },
+   {
+    "n": 16,
+    "par": 3,
+    "si": 18
+   },
+   {
+    "n": 17,
+    "par": 5,
+    "si": 6
+   },
+   {
+    "n": 18,
+    "par": 3,
+    "si": 14
+   }
+  ]
+ },
+ "markConvention": {},
+ "players": [
+  {
+   "name": "P1",
+   "strokes": [
+    6,
+    6,
+    6,
+    3,
+    4,
+    4,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    3,
+    5,
+    4,
+    4,
+    5,
+    3
+   ],
+   "alternatives": [
+    [],
+    [],
+    [],
+    [],
+    [
+     5
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ],
+   "out": 44,
+   "in": 39,
+   "total": 83
+  },
+  {
+   "name": "P2",
+   "strokes": [
+    7,
+    6,
+    7,
+    5,
+    7,
+    6,
+    8,
+    8,
+    7,
+    7,
+    6,
+    7,
+    7,
+    9,
+    7,
+    4,
+    7,
+    5
+   ],
+   "out": 61,
+   "in": 59,
+   "total": 120
+  },
+  {
+   "name": "P3",
+   "strokes": [
+    8,
+    7,
+    6,
+    4,
+    7,
+    7,
+    5,
+    7,
+    6,
+    7,
+    6,
+    6,
+    6,
+    6,
+    7,
+    5,
+    7,
+    5
+   ],
+   "out": 57,
+   "in": 55,
+   "total": 112
+  }
+ ],
+ "notes": [
+  "Hard card: overwritten digits, struck-out cells, scores between rows.",
+  "P1 hole 5 is read 4 because OUT=44 only works that way; the cell itself looks like an overwritten 5/4.",
+  "P2 hole 18 is an overwritten digit. I first read it 6, which made the back nine add to 60 against a printed IN of 59. Corrected to 5 after a real double-read run: both independent readings gave 5 (confidence 0.65 and 0.70), and the printed IN 59 and TOTAL 120 (= OUT 61 + IN 59) both agree with 5."
+ ]
+}

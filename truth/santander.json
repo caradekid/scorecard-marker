@@ -1,0 +1,236 @@
+{
+ "id": "santander-handwritten",
+ "course": {
+  "name": "Santander handwritten card (transcribed)",
+  "holes": [
+   {
+    "n": 1,
+    "par": 5,
+    "si": 8
+   },
+   {
+    "n": 2,
+    "par": 4,
+    "si": 4
+   },
+   {
+    "n": 3,
+    "par": 3,
+    "si": 18
+   },
+   {
+    "n": 4,
+    "par": 4,
+    "si": 2
+   },
+   {
+    "n": 5,
+    "par": 5,
+    "si": 6
+   },
+   {
+    "n": 6,
+    "par": 4,
+    "si": 16
+   },
+   {
+    "n": 7,
+    "par": 3,
+    "si": 12
+   },
+   {
+    "n": 8,
+    "par": 4,
+    "si": 10
+   },
+   {
+    "n": 9,
+    "par": 4,
+    "si": 14
+   },
+   {
+    "n": 10,
+    "par": 4,
+    "si": 3
+   },
+   {
+    "n": 11,
+    "par": 3,
+    "si": 17
+   },
+   {
+    "n": 12,
+    "par": 5,
+    "si": 1
+   },
+   {
+    "n": 13,
+    "par": 4,
+    "si": 15
+   },
+   {
+    "n": 14,
+    "par": 4,
+    "si": 7
+   },
+   {
+    "n": 15,
+    "par": 4,
+    "si": 5
+   },
+   {
+    "n": 16,
+    "par": 4,
+    "si": 11
+   },
+   {
+    "n": 17,
+    "par": 3,
+    "si": 9
+   },
+   {
+    "n": 18,
+    "par": 5,
+    "si": 13
+   }
+  ]
+ },
+ "markConvention": {
+  "CIRCLE": "BOGEY",
+  "DOUBLE_CIRCLE": "DOUBLE_OR_WORSE"
+ },
+ "players": [
+  {
+   "name": "P1",
+   "strokes": [
+    4,
+    4,
+    3,
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    4,
+    3,
+    3,
+    4,
+    4,
+    5,
+    6,
+    3,
+    4
+   ],
+   "marks": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    "CIRCLE",
+    "DOUBLE_CIRCLE",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    "CIRCLE",
+    "DOUBLE_CIRCLE",
+    null,
+    null
+   ],
+   "putts": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    2,
+    2,
+    2,
+    1,
+    1,
+    2,
+    2,
+    3,
+    2,
+    2
+   ],
+   "gir": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    false,
+    false,
+    true,
+    true
+   ],
+   "fairway": [
+    true,
+    true,
+    null,
+    true,
+    true,
+    true,
+    null,
+    false,
+    true,
+    false,
+    null,
+    true,
+    false,
+    false,
+    true,
+    false,
+    null,
+    true
+   ],
+   "cumulative": [
+    -1,
+    -1,
+    -1,
+    -1,
+    -2,
+    -1,
+    0,
+    -1,
+    -1,
+    -1,
+    -1,
+    -3,
+    -3,
+    -3,
+    -2,
+    0,
+    0,
+    -1
+   ],
+   "out": 35,
+   "in": 36,
+   "total": 71,
+   "puttsFront": 17,
+   "puttsBack": 17,
+   "puttsTotal": 34
+  }
+ ],
+ "notes": [
+  "Hole 7 DOUBLE_CIRCLE with 4 on a par 3 is a bogey: expected exactly one MARK warning (misread mark or player's own error)."
+ ]
+}
